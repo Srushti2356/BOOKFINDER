@@ -1,0 +1,6 @@
+{
+  "name": "BOOKFINDER",
+  "description": "Real-time book search and discovery platform powered by the OpenLibrary Search API.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
